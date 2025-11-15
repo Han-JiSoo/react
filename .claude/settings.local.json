@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(if not exist \"c:\\Users\\KJE\\Desktop\\React\\blog\\src\\components\" mkdir \"c:\\Users\\KJE\\Desktop\\React\\blog\\src\\components\")",
+      "Bash(mkdir:*)",
+      "Bash(npm start)",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
